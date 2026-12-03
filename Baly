@@ -1,0 +1,15 @@
+settings.gradle.kts
+build.gradle.kts
+gradle.properties
+.gitignore
+README.md
+.github/workflows/build.yml
+app/build.gradle.kts
+app/src/main/AndroidManifest.xml
+app/src/main/res/values/strings.xml
+app/src/main/res/xml/accessibility_service_config.xml
+app/src/main/java/app/tripprofit/Config.kt
+app/src/main/java/app/tripprofit/TripParser.kt
+app/src/main/java/app/tripprofit/ProfitCalculator.kt
+app/src/main/java/app/tripprofit/TripAccessibilityService.kt
+app/src/main/java/app/tripprofit/MainActivity.kt
